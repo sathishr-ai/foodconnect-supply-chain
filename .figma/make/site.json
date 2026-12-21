@@ -1,0 +1,11 @@
+{
+  "title": "FoodConnect — From Source to Safety",
+  "description": "Track food batches from source to destination, manage shipments and inspections, monitor quality alerts, and share traceability records across the supply chain.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
