@@ -161,6 +161,15 @@ npm run dev
 
 ---
 
+## 📱 Mobile Computing Highlights
+
+- **3-Tier Client–Server Architecture:** Responsive React + Vite UI, Node.js/Express REST API, and Supabase PostgreSQL.
+- **Disconnected Operation & Caching:** Local `localStorage` caching (`dynamicStore.ts`) keeps batch registration, QR decoding, and checkpoint updates functional during weak connectivity.
+- **Context-Aware & Location Tracking:** Role-adapted workflows and live shipment checkpoint tracking from farm to store dock.
+- **Hardware Integration:** Live device camera QR scanning (`getUserMedia` + `jsQR`) and QR image upload verification.
+
+---
+
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
