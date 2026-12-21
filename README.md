@@ -9,6 +9,7 @@
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://expressjs.com/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](./LICENSE)
 
 </div>
 
@@ -59,11 +60,11 @@ flowchart LR
 
 ![FoodConnect System Architecture](./system_architecture_ppt.jpg)
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend** | React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide Icons, `qrcode`, `jsqr` |
-| **Backend API** | Node.js, Express 4, JWT Authentication, `bcryptjs`, CORS |
-| **Database & Sync** | Supabase (PostgreSQL) + Browser `localStorage` offline-capable cache |
+| Layer                     | Technologies                                                                      |
+| :------------------------ | :-------------------------------------------------------------------------------- |
+| **Frontend**        | React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide Icons, `qrcode`, `jsqr` |
+| **Backend API**     | Node.js, Express 4, JWT Authentication, `bcryptjs`, CORS                        |
+| **Database & Sync** | Supabase (PostgreSQL) + Browser `localStorage` offline-capable cache            |
 
 ---
 
@@ -98,10 +99,12 @@ flowchart LR
 ## 🚀 Getting Started (Local Setup)
 
 ### 1. Prerequisites
+
 - **Node.js** (v18+ recommended)
 - **Supabase** project (run `supabase/migrations/001_initial_schema.sql` in your Supabase SQL Editor)
 
 ### 2. Environment Variables
+
 Create a `.env` file in the project root (see `.env.example`):
 
 ```env
@@ -116,6 +119,7 @@ CORS_ORIGIN=*
 ### 3. Install & Run
 
 **Start the Backend API (`http://localhost:5000`):**
+
 ```bash
 cd backend
 npm install
@@ -123,6 +127,7 @@ npm start
 ```
 
 **Start the Frontend (`http://localhost:8443`):**
+
 ```bash
 npm install
 npm run dev
@@ -132,12 +137,12 @@ npm run dev
 
 ## 🔐 Demo Accounts
 
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **Supplier** *(Green Valley Farm)* | `supplier@foodconnect.com` | `demo123` |
+| Role                                                 | Email                           | Password    |
+| :--------------------------------------------------- | :------------------------------ | :---------- |
+| **Supplier** *(Green Valley Farm)*           | `supplier@foodconnect.com`    | `demo123` |
 | **Distributor** *(Southern Route Logistics)* | `distributor@foodconnect.com` | `demo123` |
-| **Retailer** *(Chennai Fresh Mart)* | `retailer@foodconnect.com` | `demo123` |
-| **Admin** *(FoodConnect Operations)* | `admin@foodconnect.com` | `demo123` |
+| **Retailer** *(Chennai Fresh Mart)*          | `retailer@foodconnect.com`    | `demo123` |
+| **Admin** *(FoodConnect Operations)*         | `admin@foodconnect.com`       | `demo123` |
 
 *(You can reset local demo data anytime via **Settings → Reset Demo Data**.)*
 
@@ -153,6 +158,12 @@ npm run dev
 - **Frontend (Vercel / Netlify):**
   - Framework: `Vite` | Build Command: `npm run build` | Output Directory: `dist`
   - Environment Variable: `VITE_API_BASE_URL=https://<your-backend-url>/api`
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
 ---
 
